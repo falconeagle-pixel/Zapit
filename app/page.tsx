@@ -100,7 +100,7 @@ export default function Page() {
       };
       
       const response = await fetch(
-        "http://localhost:3001/api/t1/image",
+        "https://squid-app-2-abmzx.ondigitalocean.app/api/t1/image",
         {
           method: "POST",
           headers: {
@@ -164,7 +164,7 @@ export default function Page() {
     console.log("Message Data", messageData);
     axios
       .post(
-        "http://localhost:3001/api/t1/font",
+        "https://squid-app-2-abmzx.ondigitalocean.app/api/t1/font",
         messageData,
         {
           headers: {
